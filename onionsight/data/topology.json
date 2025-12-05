@@ -1,0 +1,2202 @@
+[
+    {
+        "node_id": "233bc416-4285-4bb8-abf8-9c690f60111c",
+        "role": "Middle",
+        "ip": "10.123.95.212",
+        "bandwidth": 244,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "1bd625ba-8c21-4a6a-8cfe-723cea347f3c",
+        "role": "Guard",
+        "ip": "10.182.4.139",
+        "bandwidth": 260,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "afd480cc-6742-46e1-8ea0-ce816a04b37f",
+        "role": "Middle",
+        "ip": "10.183.41.37",
+        "bandwidth": 134,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "3bab4f72-6b41-4d36-873b-52921a4c2673",
+        "role": "Exit",
+        "ip": "10.197.45.46",
+        "bandwidth": 263,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "873ea363-8c9e-4106-a9db-1a4c4048e27c",
+        "role": "Exit",
+        "ip": "10.45.5.93",
+        "bandwidth": 222,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "49e164c6-a34f-4c38-b43e-cc2b9aec8aff",
+        "role": "Exit",
+        "ip": "10.221.1.65",
+        "bandwidth": 197,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "1d60f12e-e4cf-4b10-b731-7ac647198338",
+        "role": "Middle",
+        "ip": "10.13.42.75",
+        "bandwidth": 199,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "72ed6700-67e2-45b6-9608-0c4e13f53116",
+        "role": "Middle",
+        "ip": "10.18.33.126",
+        "bandwidth": 146,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "ccd1f3dc-984c-4bb7-8b81-2f5cf736f23c",
+        "role": "Exit",
+        "ip": "10.208.198.105",
+        "bandwidth": 55,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "14a5d1af-180a-4297-9875-78912584f5c2",
+        "role": "Middle",
+        "ip": "10.137.174.29",
+        "bandwidth": 296,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "a227ad2c-990b-4976-9a76-b30e78eb87b0",
+        "role": "Exit",
+        "ip": "10.251.156.197",
+        "bandwidth": 126,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "26324b54-c827-4551-beb0-bb7cefe9180b",
+        "role": "Guard",
+        "ip": "10.66.124.81",
+        "bandwidth": 80,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "816547ed-287f-43ee-b08e-95ad500833a4",
+        "role": "Guard",
+        "ip": "10.251.12.215",
+        "bandwidth": 91,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "5be5f4f7-9950-4781-9811-5fc660c81630",
+        "role": "Middle",
+        "ip": "10.244.49.243",
+        "bandwidth": 328,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "146524ed-5c93-4a30-8841-fa3621af33eb",
+        "role": "Middle",
+        "ip": "10.88.139.198",
+        "bandwidth": 79,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "679973ba-631e-4de4-b211-267b4722e000",
+        "role": "Middle",
+        "ip": "10.27.199.212",
+        "bandwidth": 402,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "07590cec-a45c-4d7d-981f-c745628b5a79",
+        "role": "Exit",
+        "ip": "10.17.237.66",
+        "bandwidth": 286,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "ce72fdac-ef3a-49c8-ab5e-47b4dce6a739",
+        "role": "Exit",
+        "ip": "10.36.101.194",
+        "bandwidth": 195,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "11f60061-b36a-410a-ad44-2faa174f916d",
+        "role": "Guard",
+        "ip": "10.99.128.213",
+        "bandwidth": 352,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "94e667ae-a396-4f6b-bb98-2c62bfdabe01",
+        "role": "Middle",
+        "ip": "10.190.145.4",
+        "bandwidth": 172,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "5e995a6f-c965-4d72-979d-008432b49729",
+        "role": "Middle",
+        "ip": "10.56.181.232",
+        "bandwidth": 324,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "3da31029-23d3-4469-be55-e770fc171c49",
+        "role": "Middle",
+        "ip": "10.84.222.140",
+        "bandwidth": 406,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "95edb661-79a1-4bc7-938c-2c8e0cd840f8",
+        "role": "Guard",
+        "ip": "10.105.9.122",
+        "bandwidth": 487,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "5b233973-1d1a-4c02-9cd2-cce6c746c6e1",
+        "role": "Middle",
+        "ip": "10.102.196.110",
+        "bandwidth": 332,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "0719a0b7-c42a-4cfb-8187-a749afc94677",
+        "role": "Middle",
+        "ip": "10.45.50.176",
+        "bandwidth": 318,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "20597938-e280-4388-b310-3686adae0edf",
+        "role": "Guard",
+        "ip": "10.250.17.46",
+        "bandwidth": 429,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "37961a60-5a44-46bb-b974-0ffb6a544c60",
+        "role": "Guard",
+        "ip": "10.104.154.51",
+        "bandwidth": 217,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "64b56a85-a7b6-4186-b4dd-5599cf5cf9a0",
+        "role": "Middle",
+        "ip": "10.216.228.70",
+        "bandwidth": 487,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "81e3cfdc-86f4-4eb9-8f1d-377f462ff3d2",
+        "role": "Guard",
+        "ip": "10.193.117.151",
+        "bandwidth": 467,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "2f526185-197f-4e46-9469-39514e93078e",
+        "role": "Middle",
+        "ip": "10.107.151.31",
+        "bandwidth": 290,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "45089306-02eb-4017-b52a-14cb583c55db",
+        "role": "Guard",
+        "ip": "10.21.34.136",
+        "bandwidth": 185,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "7742a4ef-66d9-446a-8dad-fc932c976b0e",
+        "role": "Guard",
+        "ip": "10.246.221.209",
+        "bandwidth": 422,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "8d81f388-3e3a-402a-aa10-593bc691dfb0",
+        "role": "Middle",
+        "ip": "10.109.229.151",
+        "bandwidth": 287,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "8dd7db13-e5cd-4dd1-bfcd-1ebd7472e660",
+        "role": "Guard",
+        "ip": "10.138.204.38",
+        "bandwidth": 56,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "a833b981-762a-4c86-b4e4-cf5274b56ee1",
+        "role": "Middle",
+        "ip": "10.42.220.43",
+        "bandwidth": 92,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "6c18694d-0b29-48a1-a1f5-385591cede81",
+        "role": "Exit",
+        "ip": "10.250.175.63",
+        "bandwidth": 338,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "6f36d995-cda6-46e9-823e-06cb4e192027",
+        "role": "Middle",
+        "ip": "10.119.148.179",
+        "bandwidth": 123,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "63409f49-20c5-491d-9c9a-57cf9f1ed191",
+        "role": "Exit",
+        "ip": "10.168.155.169",
+        "bandwidth": 480,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "09df7dd0-13cd-4577-a2b2-e4cddf9938ed",
+        "role": "Exit",
+        "ip": "10.139.191.58",
+        "bandwidth": 283,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "322b475f-12d6-4992-8d2c-bc565efb5ad0",
+        "role": "Middle",
+        "ip": "10.181.59.186",
+        "bandwidth": 87,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "6e53195f-5ddf-4c9a-b615-8e837373ebd5",
+        "role": "Exit",
+        "ip": "10.168.254.62",
+        "bandwidth": 310,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "e584572b-29fb-4ee3-920b-d1ec132cf91b",
+        "role": "Exit",
+        "ip": "10.166.100.118",
+        "bandwidth": 242,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "1b45d0c5-56f8-4394-914a-c517713a9762",
+        "role": "Middle",
+        "ip": "10.36.173.99",
+        "bandwidth": 132,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "76f95d4d-ab2c-4029-923e-5ba771e323cd",
+        "role": "Middle",
+        "ip": "10.29.118.25",
+        "bandwidth": 254,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "cb8bc6e9-3e42-4d99-974c-d87c7f9f643b",
+        "role": "Middle",
+        "ip": "10.199.207.57",
+        "bandwidth": 136,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "084bd5ef-7897-449e-b284-caa90513a7f8",
+        "role": "Guard",
+        "ip": "10.6.190.231",
+        "bandwidth": 195,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "e928d5e4-e1ee-49c9-830b-19c104ac6d78",
+        "role": "Guard",
+        "ip": "10.112.104.67",
+        "bandwidth": 104,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "1bd5f38f-ac78-4c84-be4b-f68622b21943",
+        "role": "Middle",
+        "ip": "10.173.236.48",
+        "bandwidth": 113,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "fe5babe4-80ef-428a-8dfd-748137354ddb",
+        "role": "Exit",
+        "ip": "10.245.10.137",
+        "bandwidth": 21,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "26177f09-62f3-49e0-9098-45d225177dac",
+        "role": "Middle",
+        "ip": "10.130.250.21",
+        "bandwidth": 236,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "6f6290b7-997d-4594-ad7d-6b0decacee89",
+        "role": "Exit",
+        "ip": "10.11.247.146",
+        "bandwidth": 67,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "3da9e68b-a15e-4bdd-b2d2-b43d3d48c5f2",
+        "role": "Guard",
+        "ip": "10.61.196.4",
+        "bandwidth": 438,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "e5d04fa5-4f37-4211-9097-a9506b16a281",
+        "role": "Middle",
+        "ip": "10.190.74.198",
+        "bandwidth": 226,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "7f2a92e9-e5bc-46f8-83bf-674720ee39a1",
+        "role": "Middle",
+        "ip": "10.137.177.191",
+        "bandwidth": 450,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "f8868c89-a1c3-4de5-af9f-c0d5af1ad316",
+        "role": "Middle",
+        "ip": "10.131.199.136",
+        "bandwidth": 484,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "e00a543b-740e-4eda-8fa9-61d9db3d296e",
+        "role": "Middle",
+        "ip": "10.223.153.133",
+        "bandwidth": 140,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "b51dcabe-0980-45e5-9bda-81f0ce13208e",
+        "role": "Middle",
+        "ip": "10.71.164.205",
+        "bandwidth": 454,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "7ad9b520-de8f-4b9d-abe8-4811bb772773",
+        "role": "Guard",
+        "ip": "10.99.171.80",
+        "bandwidth": 157,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "72a06d3b-e8ad-45aa-8cae-609c43da296c",
+        "role": "Middle",
+        "ip": "10.162.192.61",
+        "bandwidth": 404,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "e2819833-59c5-499f-94d5-614aa0002e0d",
+        "role": "Middle",
+        "ip": "10.37.223.131",
+        "bandwidth": 81,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "cb72cf5d-8047-4daf-94ff-1905db9cd565",
+        "role": "Guard",
+        "ip": "10.123.147.146",
+        "bandwidth": 378,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "6eaef42b-d25f-420f-b39d-bd96cd6ffdfd",
+        "role": "Middle",
+        "ip": "10.6.238.134",
+        "bandwidth": 374,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "ebcecfd1-107e-45ea-a2b9-87279cf22592",
+        "role": "Middle",
+        "ip": "10.25.130.110",
+        "bandwidth": 215,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "5c8b8d57-94aa-48eb-92c7-89daa3f2358a",
+        "role": "Middle",
+        "ip": "10.95.21.110",
+        "bandwidth": 98,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "ace8ff13-3ae5-42ed-84c9-b5b7b73d6c63",
+        "role": "Guard",
+        "ip": "10.23.168.124",
+        "bandwidth": 201,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "bdd0e0f5-8d5c-42d5-bce6-66ce96684bf8",
+        "role": "Guard",
+        "ip": "10.110.167.118",
+        "bandwidth": 312,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "9dfa6627-1d4c-49c0-b636-9e8021cc6d06",
+        "role": "Middle",
+        "ip": "10.229.146.144",
+        "bandwidth": 391,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "7f9603a4-eea1-4040-b169-394e7ed39e41",
+        "role": "Middle",
+        "ip": "10.195.196.180",
+        "bandwidth": 412,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "6da21ec8-7813-4c62-a929-2278e4f97648",
+        "role": "Exit",
+        "ip": "10.218.164.52",
+        "bandwidth": 370,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "3f2c05a6-cc5e-422a-bad0-b7cdad6a2033",
+        "role": "Middle",
+        "ip": "10.246.128.196",
+        "bandwidth": 292,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "bb5927b9-be5e-4ba3-b9e6-7a4b433ce074",
+        "role": "Guard",
+        "ip": "10.123.66.44",
+        "bandwidth": 88,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "0efb8ad9-6494-4513-9892-750b6768f335",
+        "role": "Middle",
+        "ip": "10.228.236.122",
+        "bandwidth": 179,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "bf715e94-acb0-45ce-94cf-7790335d28ad",
+        "role": "Exit",
+        "ip": "10.246.33.59",
+        "bandwidth": 43,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "5b30fc6f-4436-42a6-89e3-8eba19f47416",
+        "role": "Middle",
+        "ip": "10.4.80.68",
+        "bandwidth": 309,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "a8cc0737-6f39-4a51-beab-955e0cb6ae5b",
+        "role": "Middle",
+        "ip": "10.176.93.221",
+        "bandwidth": 260,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "fc8983c2-7552-481d-aeb4-cee4a162f3ff",
+        "role": "Middle",
+        "ip": "10.81.207.124",
+        "bandwidth": 400,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "68824418-a42e-4222-8d91-0fc324f22e02",
+        "role": "Exit",
+        "ip": "10.161.241.232",
+        "bandwidth": 390,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "83362abc-e0d3-4b44-932c-547b299d8533",
+        "role": "Exit",
+        "ip": "10.237.80.94",
+        "bandwidth": 336,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "043ef74f-848d-4124-8682-1f40b67b7798",
+        "role": "Exit",
+        "ip": "10.179.155.174",
+        "bandwidth": 57,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "195036a2-66b3-48f0-9538-c98904b80095",
+        "role": "Guard",
+        "ip": "10.176.148.209",
+        "bandwidth": 100,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "28968e5a-f15d-4ebd-b45d-216808e0af56",
+        "role": "Exit",
+        "ip": "10.86.202.253",
+        "bandwidth": 365,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "6a3f7e63-5dc2-4a01-8c27-76abd2a5bc5c",
+        "role": "Exit",
+        "ip": "10.151.253.159",
+        "bandwidth": 436,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "46882fd1-68b2-4fb4-a773-ab29c722568a",
+        "role": "Middle",
+        "ip": "10.247.219.10",
+        "bandwidth": 61,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "dadc0627-6b37-415a-8a0e-507f04b476e8",
+        "role": "Middle",
+        "ip": "10.93.214.201",
+        "bandwidth": 423,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "b4ac6145-0b74-446c-b9df-d06d224a135d",
+        "role": "Guard",
+        "ip": "10.137.71.44",
+        "bandwidth": 398,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "979aa94a-9c2c-4065-b9c7-c8a7734b7563",
+        "role": "Middle",
+        "ip": "10.143.254.180",
+        "bandwidth": 216,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "98709185-a2b9-473e-b16f-0a09a52ed5ab",
+        "role": "Middle",
+        "ip": "10.141.51.36",
+        "bandwidth": 212,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "87bab0a3-fdcd-42ab-8752-952009b6b509",
+        "role": "Guard",
+        "ip": "10.95.0.9",
+        "bandwidth": 157,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "0827cc7d-851b-4b27-8d60-3f7c0f17ce21",
+        "role": "Exit",
+        "ip": "10.146.212.86",
+        "bandwidth": 444,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "d5ace1ca-3b9b-4666-bd2c-604c8f791fdb",
+        "role": "Middle",
+        "ip": "10.86.43.98",
+        "bandwidth": 246,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "3cde358f-6f19-4d67-9524-5ac5aa136198",
+        "role": "Guard",
+        "ip": "10.248.107.104",
+        "bandwidth": 216,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "c83cb9e3-f819-437b-8b37-79d466cf4589",
+        "role": "Exit",
+        "ip": "10.202.173.168",
+        "bandwidth": 350,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "4e9eedd9-b873-4ece-a376-aa2adb65f77a",
+        "role": "Middle",
+        "ip": "10.236.159.116",
+        "bandwidth": 477,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "e0c30ff9-a691-4401-b5c4-34b20c357ccd",
+        "role": "Exit",
+        "ip": "10.127.36.211",
+        "bandwidth": 326,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "3b2da8ce-b59e-4e37-a628-526e2b280360",
+        "role": "Middle",
+        "ip": "10.198.112.170",
+        "bandwidth": 132,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "4de22aac-8faf-4582-b59c-b9c57cb6bcad",
+        "role": "Middle",
+        "ip": "10.16.74.216",
+        "bandwidth": 377,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "af471f2a-b65e-4304-807f-22c58ac43280",
+        "role": "Middle",
+        "ip": "10.216.114.149",
+        "bandwidth": 345,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "019b9028-a3e0-45e1-86a6-bbc1857f872d",
+        "role": "Middle",
+        "ip": "10.142.200.195",
+        "bandwidth": 298,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "89cc92e5-9689-4fe8-b022-306ab988e3c3",
+        "role": "Guard",
+        "ip": "10.119.84.161",
+        "bandwidth": 310,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "4ff991da-b289-467d-b0fb-45d9159df66c",
+        "role": "Middle",
+        "ip": "10.9.62.28",
+        "bandwidth": 197,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "0c52d807-7c08-42fd-bd92-9181a1987033",
+        "role": "Exit",
+        "ip": "10.63.143.136",
+        "bandwidth": 191,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "f1c4566a-5b79-4031-960e-8d138e1b0fdd",
+        "role": "Middle",
+        "ip": "10.96.140.50",
+        "bandwidth": 83,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "a11bd0bb-4f81-44ef-8d1f-a9f33ffbf004",
+        "role": "Middle",
+        "ip": "10.223.109.184",
+        "bandwidth": 234,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "15f696b5-2fcc-41de-ad8c-3bcca7ea4524",
+        "role": "Guard",
+        "ip": "10.43.55.88",
+        "bandwidth": 215,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "4b8fdae8-4667-4485-badf-963818b26006",
+        "role": "Guard",
+        "ip": "10.201.59.194",
+        "bandwidth": 145,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "9a314bc9-3ae9-406a-bc59-90ecccfa2f96",
+        "role": "Middle",
+        "ip": "10.75.218.218",
+        "bandwidth": 269,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "4b46af92-028e-4c14-a296-eaef6c572a5f",
+        "role": "Guard",
+        "ip": "10.33.83.29",
+        "bandwidth": 353,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "f2d9587c-520f-4b83-bd72-0ad3584ce987",
+        "role": "Middle",
+        "ip": "10.41.172.158",
+        "bandwidth": 212,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "dd7bd1f5-b083-4f90-bb20-5efecdfd27cf",
+        "role": "Guard",
+        "ip": "10.143.121.147",
+        "bandwidth": 461,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "bf03047b-f58c-46a4-8ccc-17a73419e1f3",
+        "role": "Guard",
+        "ip": "10.202.236.229",
+        "bandwidth": 155,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "c539ae55-e7da-430a-98f8-cac95ac9d562",
+        "role": "Middle",
+        "ip": "10.81.156.38",
+        "bandwidth": 333,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "82d71280-e158-42c5-bec1-34756fb3fbe1",
+        "role": "Middle",
+        "ip": "10.24.111.62",
+        "bandwidth": 447,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "b53178cc-6d57-479c-a539-c5cac78cf047",
+        "role": "Middle",
+        "ip": "10.163.57.78",
+        "bandwidth": 158,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "8b147e82-1b53-424b-85da-5b9b0a1e1e86",
+        "role": "Exit",
+        "ip": "10.37.213.105",
+        "bandwidth": 384,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "8af24139-be84-41bc-a8c5-61c4fa41e204",
+        "role": "Middle",
+        "ip": "10.86.29.207",
+        "bandwidth": 353,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "d9330743-613f-4f6d-88a8-143003324fc9",
+        "role": "Middle",
+        "ip": "10.101.178.160",
+        "bandwidth": 56,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "6c81ac7d-5dda-49f6-bfb8-b9e901092028",
+        "role": "Middle",
+        "ip": "10.173.245.102",
+        "bandwidth": 433,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "9c855008-d9b9-4207-93ad-5b8f4ec76704",
+        "role": "Exit",
+        "ip": "10.136.196.254",
+        "bandwidth": 144,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "5a377ebb-c67e-4654-8698-8b235421620a",
+        "role": "Guard",
+        "ip": "10.145.190.7",
+        "bandwidth": 67,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "d1c499f4-8a00-4fa2-ae32-bd55331ec6dd",
+        "role": "Guard",
+        "ip": "10.23.253.6",
+        "bandwidth": 100,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "3cd64327-0960-4b41-8856-2c49101a76f5",
+        "role": "Middle",
+        "ip": "10.241.130.107",
+        "bandwidth": 268,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "37b7b68a-35cb-4533-a3d3-2d528ebb37da",
+        "role": "Guard",
+        "ip": "10.113.45.31",
+        "bandwidth": 466,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "aeb71e8f-3f60-4a46-8760-35e8a448be75",
+        "role": "Middle",
+        "ip": "10.182.114.85",
+        "bandwidth": 453,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "2c680964-3e48-4957-b484-22fb726b2efd",
+        "role": "Middle",
+        "ip": "10.52.79.48",
+        "bandwidth": 228,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "875c6809-1603-4911-916b-e5eb80f8f28b",
+        "role": "Exit",
+        "ip": "10.210.88.97",
+        "bandwidth": 310,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "017bdbe5-169c-403f-b441-9fee62c069d0",
+        "role": "Guard",
+        "ip": "10.127.154.57",
+        "bandwidth": 76,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "2228c0ab-22bf-4163-bb7d-3e825b630e5a",
+        "role": "Middle",
+        "ip": "10.190.195.115",
+        "bandwidth": 76,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "4f2a70a3-1024-49d9-95f4-2b5a06d38883",
+        "role": "Middle",
+        "ip": "10.151.180.157",
+        "bandwidth": 187,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "d32c60a4-dd86-4016-89c2-7ddc3adb3b06",
+        "role": "Exit",
+        "ip": "10.12.140.37",
+        "bandwidth": 143,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "0807a5e3-334c-4a9a-ae56-d64b1dfdd30c",
+        "role": "Guard",
+        "ip": "10.240.25.109",
+        "bandwidth": 199,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "2d566c5e-6f08-4834-806c-dbe9858c3850",
+        "role": "Exit",
+        "ip": "10.211.104.118",
+        "bandwidth": 372,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "3041b2c6-6f99-4ece-b45a-7df9643dce8a",
+        "role": "Middle",
+        "ip": "10.230.203.103",
+        "bandwidth": 150,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "ebef1dcd-26cb-490e-9372-84bfd75463b7",
+        "role": "Middle",
+        "ip": "10.11.121.30",
+        "bandwidth": 48,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "03ab1ed4-2695-485a-bf68-011df73511e6",
+        "role": "Exit",
+        "ip": "10.64.161.193",
+        "bandwidth": 245,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "8247becd-4ba7-41f6-bd0a-75dbea592d26",
+        "role": "Guard",
+        "ip": "10.14.74.218",
+        "bandwidth": 429,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "8a39c508-e6ef-471d-9a64-17bbc9e5c077",
+        "role": "Middle",
+        "ip": "10.177.99.142",
+        "bandwidth": 463,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "a53733f6-f42c-425f-ab7d-06c21ef397c4",
+        "role": "Middle",
+        "ip": "10.39.33.87",
+        "bandwidth": 215,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "d12d7bb4-d473-4bb1-b18d-9ae08b18d3b0",
+        "role": "Middle",
+        "ip": "10.153.161.18",
+        "bandwidth": 397,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "7e7a28af-057b-4890-9e42-873ade4b227c",
+        "role": "Middle",
+        "ip": "10.119.254.191",
+        "bandwidth": 462,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "b2ffb14b-1fc3-4f29-a7c4-8ecdbce5f545",
+        "role": "Guard",
+        "ip": "10.242.153.151",
+        "bandwidth": 33,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "ec1e3fad-c9ab-4714-a01f-d861c5ffa04b",
+        "role": "Exit",
+        "ip": "10.98.146.173",
+        "bandwidth": 187,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "34d5732a-1093-47b1-a11f-0df0cbcae99e",
+        "role": "Middle",
+        "ip": "10.237.255.38",
+        "bandwidth": 233,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "2301f776-17e8-4bdb-8a34-89f7e6f8cc44",
+        "role": "Middle",
+        "ip": "10.101.54.86",
+        "bandwidth": 311,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "7acabb3b-5fe2-4a55-93b8-341e3be398d1",
+        "role": "Exit",
+        "ip": "10.5.112.132",
+        "bandwidth": 355,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "323e7da4-0617-4530-87e2-22b4357e4dd8",
+        "role": "Middle",
+        "ip": "10.140.163.248",
+        "bandwidth": 229,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "9e8a2e84-7741-4d16-8b30-91312a38d8db",
+        "role": "Middle",
+        "ip": "10.101.159.249",
+        "bandwidth": 345,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "05b0feb7-38e7-4dc8-8b5c-9c15076be92c",
+        "role": "Middle",
+        "ip": "10.102.218.83",
+        "bandwidth": 469,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "f764f23c-9c55-4ba2-afe6-19b7bcf869b6",
+        "role": "Guard",
+        "ip": "10.74.228.139",
+        "bandwidth": 142,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "25ac9659-2356-44d3-b313-3ca0249a7d5f",
+        "role": "Middle",
+        "ip": "10.84.2.135",
+        "bandwidth": 264,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "a5769824-8510-44e3-b2e8-34dc9e7b7e7b",
+        "role": "Middle",
+        "ip": "10.172.0.147",
+        "bandwidth": 175,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "99e92616-1cd8-41f8-910e-16419a9735a8",
+        "role": "Guard",
+        "ip": "10.43.96.224",
+        "bandwidth": 255,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "72319ee4-8e0b-4dac-af9c-a79d23d0d345",
+        "role": "Middle",
+        "ip": "10.137.171.73",
+        "bandwidth": 167,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "c1f10703-60da-4460-8259-3b363eb78cbc",
+        "role": "Exit",
+        "ip": "10.23.6.240",
+        "bandwidth": 52,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "74358291-7674-4de8-a55e-aa7c7f571eef",
+        "role": "Exit",
+        "ip": "10.146.41.166",
+        "bandwidth": 51,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "902175ce-7da7-4687-a176-9b91c596464c",
+        "role": "Middle",
+        "ip": "10.99.83.197",
+        "bandwidth": 479,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "57e68ce8-839d-43a7-bc64-50c6022444f7",
+        "role": "Middle",
+        "ip": "10.156.132.250",
+        "bandwidth": 149,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "470e0d3d-bd17-4b5a-b441-54e29fc89603",
+        "role": "Exit",
+        "ip": "10.51.194.137",
+        "bandwidth": 262,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "aaa083f0-7973-4ba6-9716-bd659182ebaf",
+        "role": "Middle",
+        "ip": "10.161.220.60",
+        "bandwidth": 38,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "f085c399-6e63-451c-a80f-bbb1aea6d8d3",
+        "role": "Middle",
+        "ip": "10.75.62.105",
+        "bandwidth": 404,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "da0087a8-54f6-46b5-b4d6-505bfa750636",
+        "role": "Guard",
+        "ip": "10.189.236.81",
+        "bandwidth": 66,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "bee891db-ad83-46c2-b290-c568ac613ce6",
+        "role": "Middle",
+        "ip": "10.176.117.160",
+        "bandwidth": 404,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "1811dad5-de55-4f5f-922e-bd66dc451640",
+        "role": "Exit",
+        "ip": "10.164.224.156",
+        "bandwidth": 217,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "1c4f61c8-6c6b-4e91-b98b-c8362997679a",
+        "role": "Guard",
+        "ip": "10.192.33.188",
+        "bandwidth": 27,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "9ff0bd71-151f-4c9a-896c-e175ea052e00",
+        "role": "Exit",
+        "ip": "10.236.51.186",
+        "bandwidth": 432,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "1a70085c-b747-4f80-a0df-6c06b9cb9b52",
+        "role": "Guard",
+        "ip": "10.161.21.119",
+        "bandwidth": 98,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "f1335958-db7f-433a-9893-4891277d33d1",
+        "role": "Middle",
+        "ip": "10.114.245.124",
+        "bandwidth": 459,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "64a0a10d-2f48-449a-87e5-3d3ae94fdb25",
+        "role": "Middle",
+        "ip": "10.69.174.101",
+        "bandwidth": 330,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "d4b5a46f-97fa-4172-977d-d5f8b2149c81",
+        "role": "Exit",
+        "ip": "10.46.55.48",
+        "bandwidth": 465,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "9c18ee7d-4b18-498c-882a-01895df0b66e",
+        "role": "Middle",
+        "ip": "10.173.53.103",
+        "bandwidth": 115,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "cefd38f5-892f-4c67-86c4-4fdf24ca951b",
+        "role": "Middle",
+        "ip": "10.184.249.68",
+        "bandwidth": 308,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "d9f47812-5c54-46d4-a138-a4772dbdc50f",
+        "role": "Middle",
+        "ip": "10.242.78.49",
+        "bandwidth": 299,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "2fdcd87f-ed4e-47ca-a0bb-3590c03939ae",
+        "role": "Guard",
+        "ip": "10.67.76.30",
+        "bandwidth": 319,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "9f3c11fa-fb94-49de-bb49-003a54aa68aa",
+        "role": "Middle",
+        "ip": "10.125.254.236",
+        "bandwidth": 25,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "e193f032-2b56-4807-b66c-ee2412ec8702",
+        "role": "Exit",
+        "ip": "10.158.24.160",
+        "bandwidth": 291,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "ef86e89f-b87b-460c-82e1-c1a58b281e0a",
+        "role": "Middle",
+        "ip": "10.121.113.17",
+        "bandwidth": 142,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "a4b9d9f4-149b-4c10-9add-0f8711ec619a",
+        "role": "Middle",
+        "ip": "10.66.181.46",
+        "bandwidth": 140,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "abb7050f-7852-4cce-a661-0832bb973cad",
+        "role": "Middle",
+        "ip": "10.17.160.193",
+        "bandwidth": 327,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "4ed921c5-98f2-4b96-b767-69f70d8e8957",
+        "role": "Middle",
+        "ip": "10.88.224.220",
+        "bandwidth": 354,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "8ff8fa3c-46d0-4fff-91da-dacc669083c2",
+        "role": "Exit",
+        "ip": "10.111.45.139",
+        "bandwidth": 123,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "567bea00-e26f-451c-89ac-bf879b96536a",
+        "role": "Middle",
+        "ip": "10.107.194.79",
+        "bandwidth": 129,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "c1e5b483-6b7b-4066-8b72-fbe0461f5f16",
+        "role": "Middle",
+        "ip": "10.116.4.11",
+        "bandwidth": 425,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "98767e22-8bc2-4f8b-8f77-abb96ea873f5",
+        "role": "Exit",
+        "ip": "10.105.220.200",
+        "bandwidth": 149,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "1714e1c1-ba0c-49e0-959e-cd7fcb7204fc",
+        "role": "Middle",
+        "ip": "10.152.248.153",
+        "bandwidth": 62,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "8fb5d467-505e-4536-9ad8-225996551bba",
+        "role": "Middle",
+        "ip": "10.222.45.116",
+        "bandwidth": 380,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "6c431158-c50b-418d-a33a-7583951d51a1",
+        "role": "Middle",
+        "ip": "10.121.98.157",
+        "bandwidth": 64,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "a3682ece-2daf-488e-a1c0-c655ce7ba74a",
+        "role": "Guard",
+        "ip": "10.77.162.182",
+        "bandwidth": 418,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "b04560c8-c4e9-4096-b49c-de000bf027ba",
+        "role": "Exit",
+        "ip": "10.175.94.140",
+        "bandwidth": 163,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "f1069a92-36bb-4185-a304-8d628eaefdbf",
+        "role": "Guard",
+        "ip": "10.82.12.239",
+        "bandwidth": 283,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "07b813be-e416-4241-8130-3a4626958abd",
+        "role": "Middle",
+        "ip": "10.216.44.104",
+        "bandwidth": 438,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "85d09358-a392-4534-885f-b0c90b19b377",
+        "role": "Exit",
+        "ip": "10.136.250.116",
+        "bandwidth": 72,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "f0bf7cf1-c14b-45cf-a275-29e41b7c527f",
+        "role": "Exit",
+        "ip": "10.203.252.188",
+        "bandwidth": 240,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "ff7ab7dd-1ee0-4320-8f9c-2a4215124dc1",
+        "role": "Middle",
+        "ip": "10.220.203.21",
+        "bandwidth": 451,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "a4902163-af4d-4e70-b773-962f002c841b",
+        "role": "Middle",
+        "ip": "10.225.197.1",
+        "bandwidth": 472,
+        "flags": {
+            "Running": true,
+            "Stable": false,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "8941e4b6-a0f0-4179-b193-caac34a8f056",
+        "role": "Exit",
+        "ip": "10.45.89.142",
+        "bandwidth": 453,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "33f27395-b026-4a3b-b698-4536554a3760",
+        "role": "Middle",
+        "ip": "10.50.38.131",
+        "bandwidth": 455,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "6d74ff48-c255-481a-a617-d149bb15dbac",
+        "role": "Middle",
+        "ip": "10.41.33.245",
+        "bandwidth": 436,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "474d9bcf-32cd-489d-938a-17657bce3c9b",
+        "role": "Guard",
+        "ip": "10.223.146.73",
+        "bandwidth": 51,
+        "flags": {
+            "Running": false,
+            "Stable": true,
+            "Fast": false
+        }
+    },
+    {
+        "node_id": "e1f98263-1520-4d88-a8f4-d8405377866e",
+        "role": "Middle",
+        "ip": "10.183.74.26",
+        "bandwidth": 97,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "a146ef26-3988-4f54-a208-b47b32a83cf6",
+        "role": "Exit",
+        "ip": "10.23.52.19",
+        "bandwidth": 455,
+        "flags": {
+            "Running": true,
+            "Stable": true,
+            "Fast": true
+        }
+    },
+    {
+        "node_id": "946dd557-90fe-4745-a5ea-f86f8dc595e8",
+        "role": "Middle",
+        "ip": "10.72.131.95",
+        "bandwidth": 278,
+        "flags": {
+            "Running": false,
+            "Stable": false,
+            "Fast": false
+        }
+    }
+]

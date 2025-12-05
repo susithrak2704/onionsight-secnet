@@ -1,0 +1,10 @@
+body {
+    background: #111;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+#graph {
+    margin-top: 20px;
+}

@@ -1,0 +1,341 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>🧅 OnionSight - Origin Probability Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#0f111a; color:#fff; margin: 12px;}
+    h1 { margin-bottom: 6px; }
+    .top { display:flex; gap:16px; align-items:flex-start; }
+    .left { flex: 1; min-width: 360px; }
+    .right { width: 320px; }
+    .card { background:#12131a; padding:12px; border-radius:10px; margin-bottom:12px; }
+    #graph { width:100%; height:420px; background:#0b0c10; border-radius:8px; }
+    #timeline { width:100%; height:120px; background:#0b0c10; border-radius:8px; margin-top:12px; }
+    .btn { background:#2b6bdb; border:none; color:white; padding:8px 10px; border-radius:6px; cursor:pointer; margin-right:8px;}
+    .candidate { padding:6px 8px; border-radius:6px; background:#0f1724; margin-bottom:6px; }
+    .bar { height:10px; background:#2b6bdb; display:inline-block; border-radius:6px; }
+    .info { margin-top:8px; font-size:13px; color:#cbd5e1;}
+    pre { background:#000; padding:8px; border-radius:6px; color:#0f0; overflow:auto; }
+  </style>
+</head>
+<body>
+  <h1>🧅 OnionSight - Origin Probability Dashboard</h1>
+  <p class="info">Displaying correlation results from results.json</p>
+
+  <div class="top">
+    <div class="left">
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <h3 style="margin:0;">Correlation Output</h3>
+          <div>
+            <button class="btn" id="fitBtn">Fit Graph</button>
+            <button class="btn" id="downloadBtn">Download Report</button>
+          </div>
+        </div>
+        <div id="textResults" style="margin-top:12px;"></div>
+      </div>
+
+      <div class="card">
+        <h4 style="margin:0 0 8px 0;">Node Graph + Visual Circuits</h4>
+        <svg id="graph"></svg>
+        <div id="timeline"></div>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="card">
+        <h4 style="margin:0 0 8px 0;">Top Candidates (selected)</h4>
+        <div id="candidatesList">Click a result to view candidates</div>
+      </div>
+      <div class="card">
+        <h4 style="margin:0 0 8px 0;">Details</h4>
+        <div id="detailBox">Click a node or candidate to see details</div>
+      </div>
+    </div>
+  </div>
+
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script>
+const resultsUrl = "/results";
+
+let rawResults = null;
+let nodes = [], links = [];
+let svg, width, height, simulation, gZoom;
+let zoomBehavior;
+
+function formatResultsText(data) {
+  // Accept either list or single object
+  const items = Array.isArray(data) ? data : [data];
+  const container = document.getElementById("textResults");
+  container.innerHTML = "";
+  items.forEach((item, idx) => {
+    const card = document.createElement("div");
+    card.className = "card";
+    card.style.marginBottom = "8px";
+
+    const title = document.createElement("div");
+    title.innerHTML = `<strong>Result ${idx+1}</strong><br>
+      Egress IP: ${item.egress_ip || item.egress || 'N/A'} &nbsp; | &nbsp; Time: ${item.egress_time || item.time || 'N/A'}<br>
+      Packet Size: ${item.packet_size || 'N/A'}`;
+    card.appendChild(title);
+
+    const list = document.createElement("div");
+    list.style.marginTop = "8px";
+    (item.top_candidates || []).forEach((c, i) => {
+      const line = document.createElement("div");
+      line.className = "candidate";
+      const ingress = c.ingress_ip || c.ingress || 'N/A';
+      const score = (c.final_score || c.final || c.score || 0).toFixed(2);
+      line.innerHTML = `<strong>${i+1}.</strong> ${ingress} — Score: ${score}`;
+      line.onclick = () => showCandidates(item, i);
+      list.appendChild(line);
+    });
+    card.appendChild(list);
+    container.appendChild(card);
+  });
+}
+
+function showCandidates(item, i) {
+  const candidatesBox = document.getElementById("candidatesList");
+  candidatesBox.innerHTML = "";
+  (item.top_candidates || []).forEach((c) => {
+    const div = document.createElement("div");
+    div.className = "candidate";
+    const ingress = c.ingress_ip || c.ingress || 'N/A';
+    const score = (c.final_score || c.final || c.score || 0);
+    const bar = document.createElement("div");
+    bar.className = "bar";
+    bar.style.width = Math.round(score * 200) + "px";
+    div.innerHTML = `<div><strong>${ingress}</strong> — ${score.toFixed ? score.toFixed(2) : score}</div>`;
+    div.appendChild(bar);
+    div.onclick = () => {
+      document.getElementById("detailBox").innerText = JSON.stringify(c, null, 2);
+    }
+    candidatesBox.appendChild(div);
+  });
+}
+
+function prepareGraphData(items) {
+  // Build nodes/links from results list
+  nodes = [];
+  links = [];
+  const nodeMap = new Map();
+
+  const itemsArr = Array.isArray(items) ? items : [items];
+
+  itemsArr.forEach((it, rIdx) => {
+    const eNodeId = `egress:${it.egress_ip || it.egress || ('egress:'+rIdx)}`;
+    if (!nodeMap.has(eNodeId)) {
+      nodeMap.set(eNodeId, { id: eNodeId, ip: it.egress_ip || it.egress, type: 'egress' });
+    }
+    (it.top_candidates || []).forEach((c, ci) => {
+      const iip = c.ingress_ip || c.ingress || ('ingress:'+ci+':'+rIdx);
+      const inodeId = `ingress:${iip}`;
+      if (!nodeMap.has(inodeId)) {
+        nodeMap.set(inodeId, { id: inodeId, ip: iip, type: 'ingress' });
+      }
+      links.push({ source: inodeId, target: eNodeId, score: (c.final_score || c.final || c.score || 0) });
+    });
+  });
+
+  nodes = Array.from(nodeMap.values());
+}
+
+function drawGraph() {
+  svg = d3.select("#graph");
+  svg.selectAll("*").remove();
+  width = svg.node().clientWidth;
+  height = svg.node().clientHeight;
+
+  // group for zooming
+  gZoom = svg.append("g").attr("class", "g-zoom");
+
+  // define arrow marker
+  svg.append("defs").append("marker")
+    .attr("id","arrow")
+    .attr("viewBox","0 -5 10 10")
+    .attr("refX", 20)
+    .attr("refY", 0)
+    .attr("markerWidth",6)
+    .attr("markerHeight",6)
+    .attr("orient","auto")
+    .append("path").attr("d","M0,-5L10,0L0,5").attr("fill","#888");
+
+  // lines and nodes
+  const link = gZoom.append("g")
+    .attr("class","links")
+    .selectAll("line")
+    .data(links)
+    .enter()
+    .append("line")
+    .attr("stroke-width", d => Math.max(1, d.score * 3))
+    .attr("stroke", "#888")
+    .attr("marker-end","url(#arrow)");
+
+  const node = gZoom.append("g")
+    .attr("class","nodes")
+    .selectAll("g")
+    .data(nodes)
+    .enter()
+    .append("g")
+    .call(drag(simulation));
+
+  node.append("circle")
+    .attr("r", 8)
+    .attr("fill", d => d.type === 'egress' ? "#ef4444" : "#60a5fa");
+
+  node.append("text")
+    .attr("x", 12)
+    .attr("y", 4)
+    .text(d => d.ip)
+    .style("font-size","11px")
+    .style("fill","#cbd5e1");
+
+  // simulation
+  simulation = d3.forceSimulation(nodes)
+    .force("link", d3.forceLink(links).id(d => d.id).distance(120).strength(0.5))
+    .force("charge", d3.forceManyBody().strength(-200))
+    .force("center", d3.forceCenter(width/2, height/2))
+    .on("tick", ticked);
+
+  function ticked() {
+    link
+      .attr("x1", d => d.source.x)
+      .attr("y1", d => d.source.y)
+      .attr("x2", d => d.target.x)
+      .attr("y2", d => d.target.y);
+
+    node.attr("transform", d => `translate(${d.x},${d.y})`);
+  }
+
+  // zoom behavior
+  zoomBehavior = d3.zoom().on("zoom", (event) => {
+    gZoom.attr("transform", event.transform);
+  });
+  svg.call(zoomBehavior);
+
+  // node interactivity (show details on click, don't re-run simulation)
+  gZoom.selectAll(".nodes circle").on("click", (event, d) => {
+    document.getElementById("detailBox").innerText = JSON.stringify(d, null, 2);
+    focusNode(d);
+  });
+
+  // initial fit
+  setTimeout(fitGraph, 600);
+}
+
+function drag(sim) {
+  function dragstarted(event, d) {
+    if (!event.active) sim.alphaTarget(0.3).restart();
+    d.fx = d.x;
+    d.fy = d.y;
+  }
+  function dragged(event, d) {
+    d.fx = event.x;
+    d.fy = event.y;
+  }
+  function dragended(event, d) {
+    if (!event.active) sim.alphaTarget(0);
+    d.fx = null;
+    d.fy = null;
+  }
+  return d3.drag().on("start", dragstarted).on("drag", dragged).on("end", dragended);
+}
+
+function fitGraph() {
+  // Fit the graph to the SVG viewbox
+  const g = gZoom.node();
+  if (!g) return;
+  const bbox = g.getBBox();
+  const svgEl = svg.node();
+  const svgW = svgEl.clientWidth;
+  const svgH = svgEl.clientHeight;
+
+  const scale = 0.85 * Math.min(svgW / bbox.width, svgH / bbox.height);
+  const translate = [svgW / 2 - scale * (bbox.x + bbox.width / 2), svgH / 2 - scale * (bbox.y + bbox.height / 2)];
+
+  svg.transition().duration(600).call(zoomBehavior.transform, d3.zoomIdentity.translate(translate[0], translate[1]).scale(scale));
+}
+
+function focusNode(d) {
+  // Pan to the node gently, don't change scale
+  const svgEl = svg.node();
+  const svgW = svgEl.clientWidth;
+  const svgH = svgEl.clientHeight;
+  const transform = d3.zoomTransform(svgEl);
+  const x = d.x;
+  const y = d.y;
+  const translate = [svgW / 2 - transform.k * x, svgH / 2 - transform.k * y];
+  svg.transition().duration(600).call(zoomBehavior.transform, d3.zoomIdentity.translate(translate[0], translate[1]).scale(transform.k));
+}
+
+function drawTimeline(items) {
+  // Simple timeline: map egress timestamps horizontally and mark matched ingress events
+  const container = d3.select("#timeline");
+  container.selectAll("*").remove();
+  const width = container.node().clientWidth;
+  const height = container.node().clientHeight;
+  const svgTL = container.append("svg").attr("width", width).attr("height", height);
+
+  const data = Array.isArray(items) ? items : [items];
+  // collect times
+  const times = [];
+  data.forEach(it => {
+    const t = new Date(it.egress_time || it.time || Date.now());
+    times.push(t);
+    (it.top_candidates || []).forEach(c => {
+      // we won't have ingress_time but we can plot offsets if present
+      if (c.ingress_time) times.push(new Date(c.ingress_time));
+    });
+  });
+  if (times.length === 0) return;
+  const minT = Math.min(...times.map(t=>t.getTime()));
+  const maxT = Math.max(...times.map(t=>t.getTime()));
+  const xScale = d3.scaleTime().domain([new Date(minT), new Date(maxT)]).range([40, width-40]);
+
+  // axis
+  const xAxis = d3.axisBottom(xScale).ticks(4).tickFormat(d3.timeFormat("%H:%M:%S"));
+  svgTL.append("g").attr("transform", `translate(0, ${height-30})`).call(xAxis).selectAll("text").style("fill","#cbd5e1");
+
+  // plot egress events
+  data.forEach((it, i) => {
+    const tE = new Date(it.egress_time || it.time || Date.now());
+    svgTL.append("circle")
+      .attr("cx", xScale(tE))
+      .attr("cy", 30 + (i%2)*18)
+      .attr("r", 5)
+      .attr("fill","#ef4444");
+
+    svgTL.append("text")
+      .attr("x", xScale(tE)+8)
+      .attr("y", 34 + (i%2)*18)
+      .attr("fill","#cbd5e1")
+      .style("font-size","11px")
+      .text(it.egress_ip || it.egress || 'egress');
+  });
+}
+
+document.getElementById("fitBtn").onclick = () => fitGraph();
+document.getElementById("downloadBtn").onclick = () => {
+  window.open('/download-report', '_blank');
+};
+
+fetch(resultsUrl)
+  .then(resp => {
+    if (!resp.ok) throw new Error('Server returned ' + resp.status);
+    return resp.json();
+  })
+  .then(data => {
+    rawResults = data;
+    formatResultsText(data);
+    prepareGraphData(data);
+    drawGraph();
+    drawTimeline(data);
+  })
+  .catch(err => {
+    document.getElementById("textResults").innerText = "Error loading results: " + err;
+  });
+</script>
+</body>
+</html>
